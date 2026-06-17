@@ -4,6 +4,7 @@ import com.mojang.brigadier.CommandDispatcher;
 import com.mojang.brigadier.arguments.IntegerArgumentType;
 import com.mojang.brigadier.arguments.StringArgumentType;
 import com.mojang.brigadier.context.CommandContext;
+import com.mojang.brigadier.exceptions.CommandSyntaxException;
 import com.mojang.brigadier.suggestion.Suggestions;
 import com.mojang.brigadier.suggestion.SuggestionsBuilder;
 import com.pfws.playerbasicstats.PlayerBasicStats;
@@ -75,7 +76,7 @@ public class StatsAdminCommand {
 
     // ========== /statadmin setLevel <player> <statType> <level> ==========
 
-    private static int setLevel(CommandContext<CommandSourceStack> ctx) {
+    private static int setLevel(CommandContext<CommandSourceStack> ctx) throws CommandSyntaxException {
         ServerPlayer target = EntityArgument.getPlayer(ctx, "target");
         String statId = StringArgumentType.getString(ctx, "statType");
         int level = IntegerArgumentType.getInteger(ctx, "level");
@@ -109,7 +110,7 @@ public class StatsAdminCommand {
 
     // ========== /statadmin setProgress <player> <statType> <progress> ==========
 
-    private static int setProgress(CommandContext<CommandSourceStack> ctx) {
+    private static int setProgress(CommandContext<CommandSourceStack> ctx) throws CommandSyntaxException {
         ServerPlayer target = EntityArgument.getPlayer(ctx, "target");
         String statId = StringArgumentType.getString(ctx, "statType");
         int progress = IntegerArgumentType.getInteger(ctx, "progress");
@@ -136,7 +137,7 @@ public class StatsAdminCommand {
 
     // ========== /statadmin toggleEffects <player> <statType> ==========
 
-    private static int toggleEffects(CommandContext<CommandSourceStack> ctx) {
+    private static int toggleEffects(CommandContext<CommandSourceStack> ctx) throws CommandSyntaxException {
         ServerPlayer target = EntityArgument.getPlayer(ctx, "target");
         String statId = StringArgumentType.getString(ctx, "statType");
 

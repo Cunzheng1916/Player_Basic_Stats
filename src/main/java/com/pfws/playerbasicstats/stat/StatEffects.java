@@ -1,6 +1,7 @@
 package com.pfws.playerbasicstats.stat;
 
 import com.pfws.playerbasicstats.config.StatsConfig;
+import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.effect.MobEffectInstance;
@@ -98,7 +99,7 @@ public class StatEffects {
                 AttributeModifier modifier = new AttributeModifier(
                         StatAttributeModifiers.ATTACK_SPEED_BONUS_ID,
                         speedBonus,
-                        AttributeModifier.Operation.MULTIPLY_BASE
+                        AttributeModifier.Operation.ADD_MULTIPLIED_BASE
                 );
                 attribute.addPermanentModifier(modifier);
             }
@@ -193,7 +194,7 @@ public class StatEffects {
         if (duration <= 0) return;
 
         player.addEffect(new MobEffectInstance(
-                MobEffects.JUMP,
+                MobEffects.JUMP_BOOST,
                 duration * 20,
                 ltLevel.getJumpBoostLevel(),
                 false,
@@ -241,9 +242,7 @@ public class StatEffects {
      * 属性修改器 ID 常量
      */
     public static class StatAttributeModifiers {
-        public static final net.minecraft.resources.ResourceLocation HEALTH_BONUS_ID =
-                net.minecraft.resources.ResourceLocation.fromNamespaceAndPath("player_basic_stats", "health_bonus");
-        public static final net.minecraft.resources.ResourceLocation ATTACK_SPEED_BONUS_ID =
-                net.minecraft.resources.ResourceLocation.fromNamespaceAndPath("player_basic_stats", "attack_speed_bonus");
+        public static final Identifier HEALTH_BONUS_ID = Identifier.fromNamespaceAndPath("player_basic_stats", "health_bonus");
+        public static final Identifier ATTACK_SPEED_BONUS_ID = Identifier.fromNamespaceAndPath("player_basic_stats", "attack_speed_bonus");
     }
 }

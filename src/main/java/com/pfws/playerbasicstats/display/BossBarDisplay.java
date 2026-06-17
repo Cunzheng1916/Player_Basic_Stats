@@ -128,6 +128,7 @@ public class BossBarDisplay {
         Map<StatType, ServerBossEvent> bars = BOSS_BARS.computeIfAbsent(player.getUUID(),
                 u -> new EnumMap<>(StatType.class));
         return bars.computeIfAbsent(type, t -> new ServerBossEvent(
+                UUID.randomUUID(),
                 Component.empty(),
                 BossEvent.BossBarColor.GREEN,
                 BossEvent.BossBarOverlay.PROGRESS
