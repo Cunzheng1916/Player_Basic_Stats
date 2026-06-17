@@ -1,0 +1,23 @@
+{
+    "schemaVersion": 1,
+    "id": "player_basic_stats",
+    "version": "${version}",
+    "name": "Player Basic Stats",
+    "description": "A server-side mod that adds RPG-style attribute progression: Health from eating, Combat Instinct from dealing damage, and Leg Training from fall damage.",
+    "authors": ["PFWs"],
+    "contact": { "homepage": "https://github.com/PFWs", "sources": "https://github.com/PFWs" },
+    "license": "MIT",
+    "environment": "server",
+    "entrypoints": {
+        "main": ["com.pfws.playerbasicstats.PlayerBasicStats"]
+    },
+    "mixins": [
+        "player_basic_stats.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=0.19.3",
+        "minecraft": "~26.1.1",
+        "java": ">=25",
+        "fabric-api": "*"
+    }
+}

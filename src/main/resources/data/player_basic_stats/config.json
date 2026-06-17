@@ -1,0 +1,69 @@
+{
+    "displaySettings": {
+        "progressBarInterval": 50,
+        "progressBarDuration": 2,
+        "levelUpBarDuration": 5
+    },
+    "stats": {
+        "health": {
+            "name": "健康",
+            "levels": [
+                { "level": 0, "requiredProgress": 0, "maxHealthBonus": 0, "poisonResistChance": 0, "poisonResistIncrement": 0, "poisonResistInterval": 0, "poisonResistMax": 0 },
+                { "level": 1, "requiredProgress": 800, "maxHealthBonus": 2, "poisonResistChance": 0, "poisonResistIncrement": 0, "poisonResistInterval": 0, "poisonResistMax": 0 },
+                { "level": 2, "requiredProgress": 800, "maxHealthBonus": 4, "poisonResistChance": 0, "poisonResistIncrement": 0, "poisonResistInterval": 0, "poisonResistMax": 0 },
+                { "level": 3, "requiredProgress": 800, "maxHealthBonus": 6, "poisonResistChance": 0, "poisonResistIncrement": 0, "poisonResistInterval": 0, "poisonResistMax": 0 },
+                { "level": 4, "requiredProgress": 800, "maxHealthBonus": 8, "poisonResistChance": 0, "poisonResistIncrement": 0, "poisonResistInterval": 0, "poisonResistMax": 0 },
+                { "level": 5, "requiredProgress": 1000, "maxHealthBonus": 12, "poisonResistChance": 0, "poisonResistIncrement": 0, "poisonResistInterval": 0, "poisonResistMax": 0 },
+                { "level": 6, "requiredProgress": 1600, "maxHealthBonus": 14, "poisonResistChance": 0, "poisonResistIncrement": 0, "poisonResistInterval": 0, "poisonResistMax": 0 },
+                { "level": 7, "requiredProgress": 1600, "maxHealthBonus": 16, "poisonResistChance": 0, "poisonResistIncrement": 0, "poisonResistInterval": 0, "poisonResistMax": 0 },
+                { "level": 8, "requiredProgress": 1600, "maxHealthBonus": 18, "poisonResistChance": 0, "poisonResistIncrement": 0, "poisonResistInterval": 0, "poisonResistMax": 0 },
+                { "level": 9, "requiredProgress": 1600, "maxHealthBonus": 20, "poisonResistChance": 0, "poisonResistIncrement": 0, "poisonResistInterval": 0, "poisonResistMax": 0 },
+                { "level": 10, "requiredProgress": 2000, "maxHealthBonus": 20, "poisonResistChance": 1, "poisonResistIncrement": 5, "poisonResistInterval": 2, "poisonResistMax": 30 }
+            ],
+            "foodProgress": {
+                "raw": 2,
+                "cooked": 3,
+                "highValue": 5
+            },
+            "highValueFoods": [
+                "minecraft:golden_apple",
+                "minecraft:enchanted_golden_apple",
+                "minecraft:golden_carrot"
+            ]
+        },
+        "combatInstinct": {
+            "name": "战斗本能",
+            "levels": [
+                { "level": 0, "requiredProgress": 0, "attackSpeedBonus": 0, "witherChance": 0, "witherDuration": 0, "witherLevel": 0, "damageBlockThreshold": 0, "damageBlockChance": 0, "damageBlockRatio": 0 },
+                { "level": 1, "requiredProgress": 1200, "attackSpeedBonus": 5, "witherChance": 0, "witherDuration": 0, "witherLevel": 0, "damageBlockThreshold": 0, "damageBlockChance": 0, "damageBlockRatio": 0 },
+                { "level": 2, "requiredProgress": 1200, "attackSpeedBonus": 5, "witherChance": 0, "witherDuration": 0, "witherLevel": 0, "damageBlockThreshold": 0, "damageBlockChance": 0, "damageBlockRatio": 0 },
+                { "level": 3, "requiredProgress": 1200, "attackSpeedBonus": 8, "witherChance": 5, "witherDuration": 1, "witherLevel": 0, "damageBlockThreshold": 0, "damageBlockChance": 0, "damageBlockRatio": 0 },
+                { "level": 4, "requiredProgress": 1200, "attackSpeedBonus": 8, "witherChance": 10, "witherDuration": 1, "witherLevel": 0, "damageBlockThreshold": 0, "damageBlockChance": 0, "damageBlockRatio": 0 },
+                { "level": 5, "requiredProgress": 1600, "attackSpeedBonus": 10, "witherChance": 10, "witherDuration": 1, "witherLevel": 0, "damageBlockThreshold": 0, "damageBlockChance": 0, "damageBlockRatio": 0 },
+                { "level": 6, "requiredProgress": 2000, "attackSpeedBonus": 10, "witherChance": 10, "witherDuration": 2, "witherLevel": 0, "damageBlockThreshold": 15, "damageBlockChance": 10, "damageBlockRatio": 20 },
+                { "level": 7, "requiredProgress": 2000, "attackSpeedBonus": 12, "witherChance": 15, "witherDuration": 2, "witherLevel": 0, "damageBlockThreshold": 15, "damageBlockChance": 15, "damageBlockRatio": 20 },
+                { "level": 8, "requiredProgress": 2000, "attackSpeedBonus": 12, "witherChance": 15, "witherDuration": 2, "witherLevel": 0, "damageBlockThreshold": 14, "damageBlockChance": 20, "damageBlockRatio": 25 },
+                { "level": 9, "requiredProgress": 2000, "attackSpeedBonus": 12, "witherChance": 15, "witherDuration": 2, "witherLevel": 1, "damageBlockThreshold": 14, "damageBlockChance": 20, "damageBlockRatio": 30 },
+                { "level": 10, "requiredProgress": 2800, "attackSpeedBonus": 15, "witherChance": 20, "witherDuration": 2, "witherLevel": 1, "damageBlockThreshold": 12, "damageBlockChance": 30, "damageBlockRatio": 40 }
+            ]
+        },
+        "legTraining": {
+            "name": "腿部锻炼",
+            "levels": [
+                { "level": 0, "requiredProgress": 0, "fallDamageReduction": 0, "jumpBoostDuration": 0, "jumpBoostLevel": 0 },
+                { "level": 1, "requiredProgress": 1000, "fallDamageReduction": 5, "jumpBoostDuration": 0, "jumpBoostLevel": 0 },
+                { "level": 2, "requiredProgress": 1200, "fallDamageReduction": 8, "jumpBoostDuration": 0, "jumpBoostLevel": 0 },
+                { "level": 3, "requiredProgress": 1200, "fallDamageReduction": 10, "jumpBoostDuration": 0, "jumpBoostLevel": 0 },
+                { "level": 4, "requiredProgress": 1200, "fallDamageReduction": 12, "jumpBoostDuration": 0, "jumpBoostLevel": 0 },
+                { "level": 5, "requiredProgress": 1600, "fallDamageReduction": 15, "jumpBoostDuration": 0, "jumpBoostLevel": 0 },
+                { "level": 6, "requiredProgress": 2000, "fallDamageReduction": 15, "jumpBoostDuration": 1, "jumpBoostLevel": 0 },
+                { "level": 7, "requiredProgress": 2200, "fallDamageReduction": 18, "jumpBoostDuration": 2, "jumpBoostLevel": 0 },
+                { "level": 8, "requiredProgress": 2400, "fallDamageReduction": 20, "jumpBoostDuration": 2, "jumpBoostLevel": 0 },
+                { "level": 9, "requiredProgress": 2400, "fallDamageReduction": 25, "jumpBoostDuration": 2, "jumpBoostLevel": 1 },
+                { "level": 10, "requiredProgress": 2800, "fallDamageReduction": 30, "jumpBoostDuration": 3, "jumpBoostLevel": 1 }
+            ],
+            "fallProgressPerDamage": 4,
+            "maxProgressPerFall": 12
+        }
+    }
+}

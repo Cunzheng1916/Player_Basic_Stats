@@ -1,0 +1,11 @@
+{
+    "required": true,
+    "package": "com.pfws.playerbasicstats.mixin",
+    "compatibilityLevel": "JAVA_25",
+    "mixins": [
+        "FallDamageMixin",
+        "FoodEatMixin"
+    ],
+    "injectors": { "defaultRequire": 1 },
+    "overwrites": { "requireAnnotations": true }
+}
